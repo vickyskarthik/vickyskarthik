@@ -85,7 +85,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [rio-ch5-analysis](https://github.com/vickyskarthik/rio-ch5-analysis) | Directional DOP covariance adaptation in radar-inertial odometry — thesis analysis scripts | Python |
+| [QGIS-CRS-Mismatch](https://github.com/vickyskarthik/QGIS-CRS-Mismatch) | Python QGIS plugin to detect and resolve CRS mismatches between map layers | Python |
 | [research_ndt](https://github.com/vickyskarthik/research_ndt) | Normal Distributions Transform research for radar scan matching | C++ |
 | [research_RIO](https://github.com/vickyskarthik/research_RIO) | Radar-Inertial Odometry: tightly-coupled 4D radar + IMU fusion | C++ |
 | [PhaRaO_oxford](https://github.com/vickyskarthik/PhaRaO_oxford) | Phase-based radar odometry on the Oxford Radar RobotCar dataset | C++ |
@@ -93,6 +93,16 @@
 | [ROS-template](https://github.com/vickyskarthik/ROS-template) | Reusable ROS workspace template with CMake & launch scaffolding ⭐ | C++ / Python |
 | [cpp-docker-dev](https://github.com/vickyskarthik/cpp-docker-dev) | Mastering C++ with Dockerized development environments | CMake |
 | [ModernCV](https://github.com/vickyskarthik/ModernCV) | Modern Computer Vision tutorial — CNNs, detection, segmentation | Python |
+
+---
+
+## 📄 Publications
+
+**Spatial Aware Feature Extraction for RADAR SLAM**  
+*Karthik S., Rani Thottungal, S.A. Pasupathy*  
+📰 **Measurement**, Volume 264, 120192 · Elsevier · **2026** · ISSN 0263-2241  
+🔗 [doi.org/10.1016/j.measurement.2025.120192](https://doi.org/10.1016/j.measurement.2025.120192)  
+`RADAR odometry` `Feature extraction` `Euclidean distance-based filtering`
 
 ---
 
